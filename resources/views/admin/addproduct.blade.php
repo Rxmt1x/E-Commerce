@@ -2,8 +2,8 @@
 
 @section('add_product')
 
-@if(session('category_message'))
-  <div style="border: 1px solid rgba(251, 247, 247, 0.93); color:white; border-radius:4px rounded; padding: 10px; margin-bottom:10px;"> {{session('category_message')}} </div>
+@if(session('product_message'))
+  <div style="border: 1px solid rgba(251, 247, 247, 0.93); color:white; border-radius:4px rounded; padding: 10px; margin-bottom:10px;"> {{session('product_message')}} </div>
 @endif
 <div class="container-fluid">
     <form action="{{route('admin.postaddproduct')}}" method="POST"enctype="multipart/form-data">
